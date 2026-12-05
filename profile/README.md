@@ -1,30 +1,18 @@
 <div align="center">
-  <a href="https://teurons.com" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://avatars.githubusercontent.com/u/78248386?s=400&u=652041e8559e1f1d92a711d959beccd30b417186&v=4">
-      <img alt="Teurons Logo" src="https://avatars.githubusercontent.com/u/78248386?s=400&u=652041e8559e1f1d92a711d959beccd30b417186&v=4" width="280"/>
-    </picture>
-  </a>
-</div>
-
-<br/>
-
-<p align="center">
-  <a href="https://x.com/teurons">
-    <img src="https://img.shields.io/twitter/follow/teurons?label=X%20Followers&style=social" alt="X Followers">
-  </a>
   <a href="https://teurons.com">
-    <img src="https://img.shields.io/badge/Docs-Available-blue" alt="Website">
+    <img alt="Teurons" src="https://avatars.githubusercontent.com/u/78248386?s=400&u=652041e8559e1f1d92a711d959beccd30b417186&v=4" width="160"/>
   </a>
-</p>
-
-<h1 align="center">Teurons</h1>
-
-<div align="center">
-Teurons creates software—open-source tools and SaaS apps—to help developers and creators build better apps quickly and efficiently.
+  <h1>Teurons</h1>
+  <p>A small, AI-native software company. Built by one developer and AI.</p>
+  <p><a href="https://teurons.com">teurons.com</a></p>
 </div>
 
-<div align="center">
-<h2 align="center">teuron (tyoo·rawn /ˈtjʊərɒn/)</h2>
-software, open-source or hosted, that enables developers and creators to build better apps quickly and efficiently.
-</div>
+## Products
+
+- **[Lumio](https://teurons.com/lumio)**: your Notion updates, inside your app. Live.
+- **[Arc](https://teurons.com/arc)**: one support ticket for every company in the chain. In development.
+- **[VDS](https://teurons.com/vds)**: write your product down once, check every change against it. In development.
+
+## Open source
+
+Tools we built along the way and keep in use. See the pinned repositories below.
